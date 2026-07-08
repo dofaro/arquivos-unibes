@@ -1,0 +1,44 @@
+.grafico {
+display: flex;
+justify-content: center;
+margin-left: auto;
+margin-right: auto;
+height: 500px;
+transition: height 0.6s;
+
+
+}
+.grafico:hover{
+height: 300px;
+}
+
+.links2{
+background-color: aliceblue;
+margin: 0.5rem;
+margin-top: 1rem;
+margin-right: 1rem;
+margin-bottom: 1rem;
+margin-left: 21rem;
+padding: 1rem;
+border-radius: 1rem;
+box-shadow: 5px 5px 5px;
+display: flex;
+justify-content: space-evenly;
+
+}
+
+.links2 a{
+text-decoration: none;
+color: blue;
+font-weight: 600;
+font-size: 1.2rem;
+font-family: sans-serif;
+
+}
+
+.linha{
+border-left: 1px solid #000000;
+
+}
+
+

@@ -1,0 +1,181 @@
+body{
+    background-color:rgb(3, 255, 255) ;
+    margin: 0;
+    background-image: url(imagens/PODEROSO.jpg);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+
+
+}
+#menu{
+    background-color: rgb(8, 95, 91);
+    width: 300px;
+    height: 1500px;
+    text-align: center;
+    box-shadow: 5px 0px 5px rgba(30, 38, 39, 0.5);
+    margin-top:-20px;
+float: left;
+
+}
+
+  .logo{
+    margin-top: 70px;
+width: 150px;
+    border-radius: 10%;
+    border: 6px double #141414;
+    box-shadow: 5px 5px 5px rgba(0, 238, 255, 0.5)
+  }
+
+  h1,h2{
+    font-size: 1.2rem;
+    color: rgb(0, 0, 0);
+    font-family: sans-serif;
+    text-shadow: 5px 5px 5px #40b9e9
+  }
+.links1 {
+text-decoration:none;
+font-family: sans-serif;
+font-size: 1.5rem;
+color: #000000;
+display: flex;
+justify-content: center;
+padding: 1rem 0;
+transition: all 0.7s ease;
+text-shadow: 5px 5px 5px #40b9e9
+
+}
+.links1:hover{
+background-color: rgb(69, 143, 140);
+color: rgb(0, 0, 0);
+font-size: 1.6rem;
+font-weight: 700;
+}
+
+#info01 {
+background-color: rgb(8,95,91);
+margin: 1rem 0.5rem 0.5rem 20rem;
+padding: 0.5rem;
+border-radius: 15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+#info02 {
+background-color: rgb(8,95,91);
+margin: 1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+ width: 300px;
+height: 200px;
+
+}
+
+#info03{
+background-color: rgb(8,95,91);
+margin: 1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 300px;
+height: 200px;
+
+}
+
+#info04{
+background-color: rgb(8,95,91);
+margin: 1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 300px;
+height: 200px;
+
+}
+
+#info05{
+background-color: rgb(8,95,91);
+margin: 1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 300px;
+height: 200px;
+
+}
+
+#info05{
+background-color: rgb(8,95,91);
+margin: 1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 300px;
+height: 200px;
+
+}
+
+#info06{
+background-color: rgb(8,95,91);
+margin: 1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 300px;
+height: 200px;
+
+}
+
+#info07{
+background-color: rgb(8,95,91);
+margin: 1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius: 15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 300px;
+height: 200px;
+
+}
+
+#info08{
+background-color:  rgb(8,95,91);
+margin: 1rem 1rem 0.5rem 1rem;
+padding: 1rem;
+border-radius:  15px;
+box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+width: 300px;
+height: 200px;
+
+}
+
+#conteudo {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+footer{
+background-color: rgb(0, 255, 213);
+font-size: 1.5rem;
+font-family: sans-serif;
+color: rgb(0, 0, 0);
+text-align: center;
+padding: 0.5rem;
+clear: both;
+}
+
+p, li, summar{
+color: #000000;
+font-size: 1rem;
+font-family: sans-serif;
+}
+
+li.info{
+color: #000000;
+}
+
+#midias{
+display: flex;
+justify-content: center;
+}
